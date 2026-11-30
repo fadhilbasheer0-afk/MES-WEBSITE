@@ -14,24 +14,28 @@ import {
 import SplitText from "@/components/motion/SplitText";
 
 const ROW_ONE_PHOTOS = [
-  { id: "p1", url: "/images/kalolsavam-duffmutt.jpg", alt: "MES HSS Mannarkkad State Kalolsavam 1st Prize Winners" },
-  { id: "p2", url: "/images/mes-campus-1.jpg", alt: "MES Campus Architecture" },
-  { id: "p3", url: "/images/mes-campus-2.jpg", alt: "MES Higher Secondary Campus Life" },
-  { id: "p4", url: "/images/kalolsavam-duffmutt.jpg", alt: "MES HSS Duff Mutt Troupe" },
-  { id: "p5", url: "/images/mes-campus-1.jpg", alt: "MES Mannarkkad Campus Ground" },
-  { id: "p6", url: "/images/mes-campus-2.jpg", alt: "MES Institutional Learning Spaces" },
+  { id: "p1", url: "/images/mes-heritage-dome.jpg", alt: "MES HSS Mannarkkad Heritage Domed Block" },
+  { id: "p2", url: "/images/mes-academic-curved.jpg", alt: "MES HSS Mannarkkad Curved Academic Wing" },
+  { id: "p3", url: "/images/kalolsavam-duffmutt.jpg", alt: "MES HSS State Kalolsavam 1st Prize Duff Mutt Champions" },
+  { id: "p4", url: "/images/mes-courtyard-quadrangle.jpg", alt: "MES Inner Courtyard Quadrangle & Pine Garden" },
+  { id: "p5", url: "/images/mes-campus-paved.jpg", alt: "MES HSS Campus Forecourt" },
+  { id: "p6", url: "/images/mes-campus-1.jpg", alt: "MES Campus Architecture & Ground" },
 ];
 
 const ROW_TWO_PHOTOS = [
-  { id: "p7", url: "/images/mes-campus-2.jpg", alt: "MES Higher Secondary Campus Life" },
-  { id: "p8", url: "/images/kalolsavam-duffmutt.jpg", alt: "MES HSS Duff Mutt Troupe" },
-  { id: "p9", url: "/images/mes-campus-1.jpg", alt: "MES Campus Architecture" },
-  { id: "p10", url: "/images/mes-campus-2.jpg", alt: "MES Institutional Learning Spaces" },
-  { id: "p11", url: "/images/kalolsavam-duffmutt.jpg", alt: "MES HSS Mannarkkad State Kalolsavam 1st Prize Winners" },
-  { id: "p12", url: "/images/mes-campus-1.jpg", alt: "MES Mannarkkad Campus Ground" },
+  { id: "p7", url: "/images/mes-campus-paved.jpg", alt: "MES HSS Campus Forecourt" },
+  { id: "p8", url: "/images/mes-courtyard-quadrangle.jpg", alt: "MES Inner Courtyard Quadrangle & Pine Garden" },
+  { id: "p9", url: "/images/mes-academic-curved.jpg", alt: "MES HSS Mannarkkad Curved Academic Wing" },
+  { id: "p10", url: "/images/mes-campus-2.jpg", alt: "MES Campus Learning Spaces" },
+  { id: "p11", url: "/images/mes-heritage-dome.jpg", alt: "MES HSS Mannarkkad Heritage Domed Block" },
+  { id: "p12", url: "/images/kalolsavam-duffmutt.jpg", alt: "MES HSS State Kalolsavam 1st Prize Duff Mutt Champions" },
 ];
 
 const ALL_PHOTOS = [
+  "/images/mes-heritage-dome.jpg",
+  "/images/mes-academic-curved.jpg",
+  "/images/mes-courtyard-quadrangle.jpg",
+  "/images/mes-campus-paved.jpg",
   "/images/kalolsavam-duffmutt.jpg",
   "/images/mes-campus-1.jpg",
   "/images/mes-campus-2.jpg",
