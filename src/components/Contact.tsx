@@ -361,7 +361,7 @@ export default function Contact() {
 
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
             <a
-              href="https://schoolwiki.in/%E0%B4%8E%E0%B4%82.%E0%B4%87.%E0%B4%8E%E0%B4%B8%E0%B5%8D.%E0%B4%8E%E0%B4%9A%E0%B5%8D%E0%B4%9A%E0%B5%8D.%E0%B4%8E%E0%B4%B8%E0%B5%8D.%E0%B4%8E%E0%B4%B8%E0%B5%8D._%E0%B4%AE%E0%B4%A3%E0%B5%8D%E0%B4%A3%E0%B4%BE%E0%B4%B0%E0%B5%8D%E0%B4%95%E0%B5%8D%E0%B4%95%E0%B4%BE%E0%B4%9F%E0%B5%8D"
+              href="https://schoolwiki.in/M.E.S.H.S.S_Mannarkkad"
               target="_blank"
               rel="noopener noreferrer"
               className="p-4 rounded-2xl bg-white dark:bg-white/5 border border-slate-200 dark:border-white/5 hover:border-blue-500/40 transition-all flex items-center justify-between group shadow-sm"
@@ -387,14 +387,14 @@ export default function Contact() {
             </a>
 
             <a
-              href="https://hscap.kerala.gov.in/"
+              href="https://schoolwiki.in/sw/c1u"
               target="_blank"
               rel="noopener noreferrer"
               className="p-4 rounded-2xl bg-white dark:bg-white/5 border border-slate-200 dark:border-white/5 hover:border-blue-500/40 transition-all flex items-center justify-between group shadow-sm"
             >
               <div>
-                <div className="text-xs font-bold text-slate-900 dark:text-white">HSCAP Admission</div>
-                <div className="text-[10px] text-slate-500 dark:text-slate-400 mt-0.5 font-mono">HSE Code: 9055</div>
+                <div className="text-xs font-bold text-slate-900 dark:text-white">Little KITEs</div>
+                <div className="text-[10px] text-slate-500 dark:text-slate-400 mt-0.5 font-mono">KITE IT & Cyber Club</div>
               </div>
               <ArrowUpRight className="w-4 h-4 text-slate-400 group-hover:text-blue-500 transition-colors" />
             </a>
